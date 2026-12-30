@@ -1,9 +1,8 @@
-```yaml
+
 name: TicketRouter Evidently Monitoring
 
 on:
   schedule:
-    # Daily at 08:00 IST (02:30 UTC)
     - cron: "30 2 * * *"
   workflow_dispatch:
 
@@ -50,9 +49,7 @@ jobs:
           import json
           import os
 
-          files = sorted(
-              glob.glob("reports/monitoring_status_*.json")
-          )
+          files = sorted(glob.glob("reports/monitoring_status_*.json"))
 
           if not files:
               print("No monitoring JSON report was generated.")
@@ -98,4 +95,3 @@ jobs:
           path: reports/
           if-no-files-found: warn
           retention-days: 30
-```
