@@ -1,3 +1,4 @@
+```yaml
 name: TicketRouter Evidently Monitoring
 
 on:
@@ -35,7 +36,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements-monitor.txt
 
-       - name: Run Evidently monitoring
+      - name: Run Evidently monitoring
         env:
           TICKETROUTER_API_URL: https://ticket-router-api-j6kh.onrender.com/api/tickets
         run: |
@@ -97,3 +98,4 @@ jobs:
           path: reports/
           if-no-files-found: warn
           retention-days: 30
+```
