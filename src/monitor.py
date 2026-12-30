@@ -12,7 +12,7 @@ API_URL = os.getenv(
     "TICKETROUTER_API_URL",
     "https://ticket-router-api-j6kh.onrender.com/api/tickets"
 )
-)
+
 
 REFERENCE_PATH = "reference_monitoring.csv"
 REPORT_DIR = "reports"
